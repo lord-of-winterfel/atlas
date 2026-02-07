@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap');
+
+@tailwind base;
+@layer base {
+  :root {
+    /* Light theme — warm paper & ink */
+    --color-surface: #faf9f6;
+    --color-surface-muted: #f0eee8;
+    --color-surface-elevated: #ffffff;
+    --color-text: #1a1915;
+    --color-text-muted: #5c5a54;
+    --color-text-inverse: #faf9f6;
+    --color-primary: #2563eb;
+    --color-primary-hover: #1d4ed8;
+    --color-primary-muted: #dbeafe;
+    --color-border: #e5e3dc;
+    --color-border-strong: #c9c6bb;
+    --color-accent: #0d9488;
+    --color-accent-soft: #ccfbf1;
+    --radius-atlas: 1rem;
+    --radius-card: 0.75rem;
+    --radius-button: 0.5rem;
+    --shadow-card: 0 1px 3px rgba(26, 25, 21, 0.06);
+    --shadow-card-hover: 0 8px 24px rgba(26, 25, 21, 0.08);
+    --shadow-elevated: 0 4px 12px rgba(26, 25, 21, 0.06);
+    --font-display: 'DM Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-body: 'DM Sans', ui-sans-serif, system-ui, sans-serif;
+  }
+
+  .dark {
+    --color-surface: #141412;
+    --color-surface-muted: #1c1b18;
+    --color-surface-elevated: #232220;
+    --color-text: #f0eee8;
+    --color-text-muted: #9a968d;
+    --color-text-inverse: #1a1915;
+    --color-primary: #3b82f6;
+    --color-primary-hover: #60a5fa;
+    --color-primary-muted: #1e3a5f;
+    --color-border: #2d2b28;
+    --color-border-strong: #3d3b37;
+    --color-accent: #2dd4bf;
+    --color-accent-soft: #134e4a;
+    --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.2);
+    --shadow-card-hover: 0 8px 24px rgba(0, 0, 0, 0.25);
+    --shadow-elevated: 0 4px 12px rgba(0, 0, 0, 0.2);
+  }
+}
+
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-surface text-text antialiased;
+  font-family: var(--font-body);
+}
